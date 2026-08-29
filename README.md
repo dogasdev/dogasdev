@@ -1,31 +1,18 @@
-<h1 align="center">dogasdev</h1>
+<h1 align="center"><i><s>dogasdev</s></i>, eu sou a Eduarda!</h1>
 
 ###
 
-<p align="center">Olá! Me chamo Eduarda, tenho 20 anos e sou natural de Alagoas.<br><br>Atualmente estou cursando Ciência da Computação na UNIMA e também fazendo um curso de Java. Sempre tive grande interesse na área de tecnologias e estou procurando aperfeiçoar nela através de projetos e trabalhos pessoais. Sendo assim, planejo transformar este espaço em uma espécie de portfólio, reunindo todos os projetos já feitos ou em andamento.</p>
+<p align="left">Estudante de Ciência da Computação, apaixonada por tecnologia e sempre em busca de novos conhecimentos e desafios. Atualmente, estou construindo minha base em Java e Spring Boot, com foco no desenvolvimento Back-end e na criação de projetos que me permitam transformar o conhecimento adquirido em prática.Tenho interesse em explorar diferentes áreas da tecnologia ao longo da minha trajetória, especialmente Back-end e Game Development — quem sabe? 🎮</p>
 
-<div align="center">
-  
-  <a href="https://github.com/dogasdev?tab=repositories&sort=stargazers">
-    <img height="25"
-      src="https://custom-icon-badges.demolab.com/github/stars/dogasdev?color=55960c&style=for-the-badge&labelColor=488207&logo=star&label=estrelas"
-    />
-  </a>
-  <a href="https://github.com/dogasdev?tab=followers">
-    <img height="25"
-      src="https://custom-icon-badges.demolab.com/github/followers/dogasdev?color=236ad3&labelColor=1155ba&style=for-the-badge&logo=github&label=Seguidores&logoColor=white"
-    />
-  </a>
-</div>
 
----
+-------
 
-<h3 align="center">Linguagens e Tecnologias</h3>
+<h3 align="center">Tech & Stack</h3>
 
 ###
 
 <div align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="60" alt="java logo"  />
+<img src="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/56ddcf59-3cb4-4f3d-851e-91ec86e67871/df9xsql-e57252a8-9e43-4673-8853-cf3b64d6bba0.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi81NmRkY2Y1OS0zY2I0LTRmM2QtODUxZS05MWVjODZlNjc4NzEvZGY5eHNxbC1lNTcyNTJhOC05ZTQzLTQ2NzMtODg1My1jZjNiNjRkNmJiYTAucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.8qwr_h4ZxPqP_ZLoP_x4J7z5uc1aZ18VrnVsHtFFdw0" height="40" alt="Java logo">
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="60" alt="python logo"  />
 </div>
