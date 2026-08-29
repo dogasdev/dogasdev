@@ -1,4 +1,4 @@
-<h1 align="center"><i><s>dogasdev</s></i>, eu sou a Eduarda!</h1>
+<h1 align="center"><i><s>dogasdev</s></i>, eu sou a Eduarda! <img src="https://static.wikia.nocookie.net/pet-simulator/images/b/ba/Pixel_Wolf.png/revision/latest?cb=20220327092033" height="25" alt="Pixel Wolf" /></h1></h1>
 
 ###
 
